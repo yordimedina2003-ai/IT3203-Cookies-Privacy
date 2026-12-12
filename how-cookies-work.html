@@ -13,10 +13,8 @@
     <!-- Website header -->
     <header id="site-header">
         <div class="title-row">
-            <!-- Cookie photo next to the title (falls back to a local drawing if the photo cannot load) -->
-            <img src="https://upload.wikimedia.org/wikipedia/commons/2/29/Choco_chip_cookie_bitten.jpg"
-                 alt="Bitten chocolate chip cookie" class="title-cookie"
-                 onerror="this.onerror=null; this.src='images/cookie.svg';">
+            <!-- Local cookie illustration -->
+            <img src="cookie.svg" alt="Bitten chocolate chip cookie" class="title-cookie" width="110" height="110">
             <h1>How Cookies Work</h1>
         </div>
         <p>Learning how websites remember information</p>
@@ -25,7 +23,7 @@
     <!-- Navigation menu -->
     <nav>
         <a href="index.html">Home</a>
-        <a href="how-cookies-work.html" class="active">How Cookies Work</a>
+        <a href="how-cookies-work.html" class="active" aria-current="page">How Cookies Work</a>
         <a href="privacy-security.html">Privacy</a>
         <a href="key-concepts.html">Key Concepts</a>
         <a href="quiz.html">Quiz</a>
@@ -99,6 +97,15 @@
             </p>
         </section>
 
+        <!-- Example of the request sent back to the server -->
+        <section>
+            <h2>A Cookie in an HTTP Request</h2>
+            <p>After a browser stores a cookie, it can include the name and value in a later request to the matching website. The browser does not send the original expiration or security attributes in this header.</p>
+            <pre class="code-box"><code>Cookie: theme=dark</code></pre>
+            <p>A server can use a session ID to look up a user's session without putting the user's password in the cookie. Browser privacy settings and cookie attributes can limit when a cookie is sent.</p>
+            <p>Source: <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cookie">MDN Cookie Header</a>.</p>
+        </section>
+
         <!-- Types of cookies -->
         <section>
             <h2>Different Types of Cookies</h2>
@@ -109,7 +116,11 @@
                 others can stay in the browser longer.
             </p>
 
-            <table>
+            <!-- Allow wide tables to scroll on small screens -->
+
+            <div class="table-wrap" tabindex="0" role="region" aria-label="Cookie information table">
+
+                <table>
                 <tr>
                     <th>Cookie Type</th>
                     <th>Purpose</th>
@@ -139,6 +150,8 @@
                         and may be used for tracking.</td>
                 </tr>
             </table>
+
+            </div>
         </section>
 
         <!-- Personal example -->

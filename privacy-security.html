@@ -13,10 +13,8 @@
     <!-- Website header -->
     <header id="site-header">
         <div class="title-row">
-            <!-- Cookie photo next to the title (falls back to a local drawing if the photo cannot load) -->
-            <img src="https://upload.wikimedia.org/wikipedia/commons/2/29/Choco_chip_cookie_bitten.jpg"
-                 alt="Bitten chocolate chip cookie" class="title-cookie"
-                 onerror="this.onerror=null; this.src='images/cookie.svg';">
+            <!-- Local cookie illustration -->
+            <img src="cookie.svg" alt="Bitten chocolate chip cookie" class="title-cookie" width="110" height="110">
             <h1>Privacy and Security</h1>
         </div>
         <p>Learning how to protect our information online</p>
@@ -26,7 +24,7 @@
     <nav>
         <a href="index.html">Home</a>
         <a href="how-cookies-work.html">How Cookies Work</a>
-        <a href="privacy-security.html" class="active">Privacy</a>
+        <a href="privacy-security.html" class="active" aria-current="page">Privacy</a>
         <a href="key-concepts.html">Key Concepts</a>
         <a href="quiz.html">Quiz</a>
         <a href="references.html">References</a>
@@ -91,6 +89,14 @@
             </ul>
         </section>
 
+        <!-- Practical browser privacy example -->
+        <section>
+            <h2>Managing Cookies in a Browser</h2>
+            <p>Browser settings let users review or remove stored site data. For example, in Firefox, the Privacy &amp; Security settings include a Cookies and Site Data section.</p>
+            <p>Removing cookies can sign users out or clear saved preferences. Blocking third-party cookies can reduce some tracking, but it does not stop every tracking method. Some website features may also stop working.</p>
+            <p>Source: <a href="https://support.mozilla.org/en-US/kb/clear-cookies-and-site-data-firefox">Mozilla Support</a>.</p>
+        </section>
+
         <!-- Privacy laws -->
         <section>
             <h2>Cookie and Privacy Laws</h2>
@@ -109,7 +115,7 @@
                 </li>
                 <li>
                     <strong>CCPA (California, USA):</strong>
-                    gives users the right to know what personal information is
+                    gives eligible California consumers the right to know what personal information is
                     collected and to opt out of the sale or sharing of it.
                 </li>
             </ul>
